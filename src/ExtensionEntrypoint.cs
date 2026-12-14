@@ -22,8 +22,7 @@ internal class ExtensionEntrypoint : Extension
             MoreInfo = "https://github.com/sboulema/DotENV",
             ReleaseNotes = "https://github.com/sboulema/DotENV/releases",
             Tags = ["dotenv", "env", "config", "syntax", "highlight"],
-            // TODO: BUG? License file is missing
-            //License = "Resources/License.txt",
+            License = "Resources\\LICENSE",
             Icon = "Resources/icon.png",
             PreviewImage = "Resources/Screenshot-light.png",
             InstallationTargetVersion = "[17.14,19.0)",
@@ -35,7 +34,5 @@ internal class ExtensionEntrypoint : Extension
     protected override void InitializeServices(IServiceCollection serviceCollection)
     {
         base.InitializeServices(serviceCollection);
-
-        // You can configure dependency injection here by adding services to the serviceCollection.
     }
 }
